@@ -1,36 +1,210 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💀 Skeptic.AI
 
-## Getting Started
+> Because your friends won't tell you your startup idea sucks.
 
-First, run the development server:
+Skeptic.AI is an aggressive, brutally honest AI validation engine that tears apart your “billion-dollar” startup idea before you waste 6 months building something nobody wants.
+
+Powered by a custom **Brutality Engine** using the Gemini API, it analyzes startup ideas for failure risks, market saturation, weak business models, fake differentiation, and hidden competition — then gives you the harsh reality founders usually avoid hearing.
+
+---
+
+# 🚀 Live Demo
+
+(Add your deployed app link here)
+
+# 📸 Preview
+
+![Skeptic AI Preview](./public/screenshot.png)
+
+---
+
+# 🔥 Features
+
+## 💀 Survival Probability Gauge
+Calculates the likelihood your startup survives the market.
+
+## ⚠️ The Harsh Reality
+Brutally honest feedback about:
+- Product-Market Fit
+- CAC vs LTV
+- Retention Risks
+- Monetization Weaknesses
+- Distribution Problems
+- Founder Delusion™
+
+## 🥊 Competitor Analysis
+Finds:
+- Existing giants already dominating
+- Silent competitors nobody talks about
+- “AI wrapper” clones
+- Saturated markets disguised as opportunities
+
+## 🔄 Smart Pivot Paths
+Gives actionable pivot suggestions:
+- B2B angles
+- niche-down opportunities
+- higher-margin positioning
+- realistic monetization strategies
+
+## 📉 Viral Potential Prediction
+Predicts whether your startup:
+- grows organically
+- depends on paid ads forever
+- becomes another dead side project
+
+---
+
+# 🧠 How It Works
+
+1. User submits startup idea  
+2. Brutality Engine analyzes:
+   - market viability
+   - competition
+   - scalability
+   - monetization
+   - defensibility
+3. Gemini API returns structured JSON  
+4. UI renders:
+   - risk score
+   - brutal feedback
+   - pivot recommendations
+   - competitor insights
+
+---
+
+# 🛠️ Tech Stack
+
+- **Framework:** Next.js (App Router)
+- **Frontend:** React + Tailwind CSS
+- **Animations:** Framer Motion
+- **AI Engine:** Google Gemini API
+- **Deployment:** Vercel
+
+---
+
+# 🧱 Architecture
+
+Skeptic.AI is designed like a production-grade AI app — not a fragile AI wrapper.
+
+## ✅ Strict JSON Schema Enforcement
+
+Prompts force Gemini to return structured responses to prevent:
+- malformed outputs
+- broken UI states
+- inconsistent rendering
+
+## 🔁 Custom Model Fallback System
+
+If the primary model:
+- fails
+- rate limits
+- returns invalid output
+
+the backend automatically reroutes requests to fallback models.
+
+## 🛡️ Resilient Error Handling
+
+Built to survive:
+- garbage user inputs
+- malformed prompts
+- API instability
+- timeout failures
+
+---
+
+# ⚡ Getting Started
+
+## 1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/skeptic-ai.git
+```
+
+## 2. Install dependencies
+
+```bash
+cd skeptic-ai
+npm install
+```
+
+## 3. Setup environment variables
+
+Create a `.env.local` file:
+
+```env
+GEMINI_API_KEY=your_google_gemini_api_key_here
+```
+
+## 4. Start development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Now open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+…and prepare to get emotionally damaged.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+# 📂 Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+/app
+/components
+/lib
+/hooks
+/public
+/styles
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+# 🎯 Vision
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Most founders build first and validate later.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+That’s backwards.
+
+Skeptic.AI exists to:
+- destroy bad startup ideas early
+- force founders to think critically
+- reduce fake startup optimism
+- help builders find ideas that actually survive
+
+---
+
+# 💼 Need a Bulletproof MVP?
+
+I built Skeptic.AI to demonstrate how modern AI applications should actually be engineered:
+- resilient backend systems
+- structured AI outputs
+- clean UI/UX
+- production-ready architecture
+- scalable frontend foundations
+
+If you're building an AI startup or SaaS MVP, let’s connect.
+
+---
+
+# 👨‍💻 Connect
+
+## X (Twitter)
+
+https://x.com/niloyhakimdev
+
+## LinkedIn
+
+https://www.linkedin.com/in/niloyhakim
+
+---
+
+# ⭐ Built With Cynical Love
+
+Built by Niloy Hakim.
+
+If this project roasted your idea properly, consider giving it a star ⭐
